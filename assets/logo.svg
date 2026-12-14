@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240" role="img" aria-label="Logo do ARA 443 Forja: bigorna com peça incandescente">
+  <rect width="240" height="240" rx="26" fill="#1c120c"/>
+  <circle cx="120" cy="112" r="82" fill="#2c1a0e"/>
+  <rect x="78" y="72" width="84" height="17" rx="4" fill="#ffd23f" stroke="#7a2d0c" stroke-width="3"/>
+  <g fill="#ffb347">
+    <circle cx="92" cy="58" r="4"/><circle cx="120" cy="48" r="3"/><circle cx="148" cy="58" r="3.6"/>
+    <circle cx="106" cy="40" r="2.4"/><circle cx="136" cy="38" r="2"/>
+  </g>
+  <path d="M28 116 L96 104 L158 104 L212 116 L158 128 L138 128 L132 154 L106 154 L100 128 L56 128 Z" fill="#4a4038" stroke="#0d0906" stroke-width="3"/>
+  <rect x="92" y="154" width="56" height="14" fill="#3a322b" stroke="#0d0906" stroke-width="3"/>
+  <rect x="74" y="168" width="92" height="17" rx="3" fill="#2c251f" stroke="#0d0906" stroke-width="3"/>
+  <text x="120" y="216" text-anchor="middle" font-family="monospace" font-size="17" letter-spacing="3" fill="#ffcf8a">ARA 443</text>
+</svg>

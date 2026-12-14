@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img">
+<rect width="820" height="460" fill="#1c1410"/>
+<text x="36" y="52" font-family="Georgia,serif" font-size="27" fill="#f3e2c7">ARA 443 · Forja — o lote da seed 443 esfriando</text>
+<text x="36" y="80" font-family="monospace" font-size="14" fill="#c9a87c">19 peças em 3 moldes · sha256 2402a3d04e43de44…</text>
+<text x="36" y="140" font-family="monospace" font-size="15" fill="#f3e2c7">molde cliente (6)</text>
+<rect x="36" y="152" width="80" height="34" rx="5" fill="#fff3c4" stroke="#0d0906" stroke-width="2"/>
+<circle cx="52" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="94" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="36" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-001</text>
+<rect x="128" y="152" width="80" height="34" rx="5" fill="#ffd23f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="144" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="186" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="128" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-002</text>
+<rect x="220" y="152" width="80" height="34" rx="5" fill="#ff8c2e" stroke="#0d0906" stroke-width="2"/>
+<circle cx="236" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="278" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="220" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-003</text>
+<rect x="312" y="152" width="80" height="34" rx="5" fill="#e8481f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="328" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="370" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="312" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-004</text>
+<rect x="404" y="152" width="80" height="34" rx="5" fill="#8c2b12" stroke="#0d0906" stroke-width="2"/>
+<circle cx="420" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="462" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="404" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-005</text>
+<rect x="496" y="152" width="80" height="34" rx="5" fill="#4a3a33" stroke="#0d0906" stroke-width="2"/>
+<circle cx="512" cy="165" r="3" fill="#0d0906" opacity="0.45"/><circle cx="554" cy="176" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="496" y="202" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-CLIENTE-006</text>
+<text x="36" y="244" font-family="monospace" font-size="15" fill="#f3e2c7">molde produto (5)</text>
+<rect x="36" y="256" width="80" height="34" rx="5" fill="#fff3c4" stroke="#0d0906" stroke-width="2"/>
+<circle cx="52" cy="269" r="3" fill="#0d0906" opacity="0.45"/><circle cx="94" cy="280" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="36" y="306" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PRODUTO-001</text>
+<rect x="128" y="256" width="80" height="34" rx="5" fill="#ffd23f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="144" cy="269" r="3" fill="#0d0906" opacity="0.45"/><circle cx="186" cy="280" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="128" y="306" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PRODUTO-002</text>
+<rect x="220" y="256" width="80" height="34" rx="5" fill="#ff8c2e" stroke="#0d0906" stroke-width="2"/>
+<circle cx="236" cy="269" r="3" fill="#0d0906" opacity="0.45"/><circle cx="278" cy="280" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="220" y="306" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PRODUTO-003</text>
+<rect x="312" y="256" width="80" height="34" rx="5" fill="#e8481f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="328" cy="269" r="3" fill="#0d0906" opacity="0.45"/><circle cx="370" cy="280" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="312" y="306" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PRODUTO-004</text>
+<rect x="404" y="256" width="80" height="34" rx="5" fill="#8c2b12" stroke="#0d0906" stroke-width="2"/>
+<circle cx="420" cy="269" r="3" fill="#0d0906" opacity="0.45"/><circle cx="462" cy="280" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="404" y="306" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PRODUTO-005</text>
+<text x="36" y="348" font-family="monospace" font-size="15" fill="#f3e2c7">molde pedido (8)</text>
+<rect x="36" y="360" width="80" height="34" rx="5" fill="#fff3c4" stroke="#0d0906" stroke-width="2"/>
+<circle cx="52" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="94" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="36" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-001</text>
+<rect x="128" y="360" width="80" height="34" rx="5" fill="#fff3c4" stroke="#0d0906" stroke-width="2"/>
+<circle cx="144" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="186" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="128" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-002</text>
+<rect x="220" y="360" width="80" height="34" rx="5" fill="#ffd23f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="236" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="278" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="220" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-003</text>
+<rect x="312" y="360" width="80" height="34" rx="5" fill="#ff8c2e" stroke="#0d0906" stroke-width="2"/>
+<circle cx="328" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="370" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="312" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-004</text>
+<rect x="404" y="360" width="80" height="34" rx="5" fill="#e8481f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="420" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="462" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="404" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-005</text>
+<rect x="496" y="360" width="80" height="34" rx="5" fill="#e8481f" stroke="#0d0906" stroke-width="2"/>
+<circle cx="512" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="554" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="496" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-006</text>
+<rect x="588" y="360" width="80" height="34" rx="5" fill="#8c2b12" stroke="#0d0906" stroke-width="2"/>
+<circle cx="604" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="646" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="588" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-007</text>
+<rect x="680" y="360" width="80" height="34" rx="5" fill="#4a3a33" stroke="#0d0906" stroke-width="2"/>
+<circle cx="696" cy="373" r="3" fill="#0d0906" opacity="0.45"/><circle cx="738" cy="384" r="2.4" fill="#0d0906" opacity="0.35"/>
+<text x="680" y="410" font-family="monospace" font-size="10.5" fill="#e8d5b5">FORJA-443-PEDIDO-008</text>
+<text x="36" y="438" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#c9a87c">mesma seed + mesmo schema = mesmo lote, byte a byte · gerado por ./bin/ara443 grafico</text>
+</svg>
