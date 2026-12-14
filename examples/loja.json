@@ -1,0 +1,39 @@
+{
+  "seed": 443,
+  "entidades": [
+    {
+      "nome": "cliente",
+      "qtd": 6,
+      "campos": [
+        {"nome": "id", "tipo": "seq", "min": 1, "unico": true},
+        {"nome": "nome", "tipo": "nome"},
+        {"nome": "email", "tipo": "email", "unico": true},
+        {"nome": "idade", "tipo": "int", "min": 18, "max": 90},
+        {"nome": "cidade", "tipo": "escolha", "opcoes": ["São Paulo", "Recife", "Curitiba", "Belém", "Goiânia"]},
+        {"nome": "ativo", "tipo": "bool"}
+      ]
+    },
+    {
+      "nome": "produto",
+      "qtd": 5,
+      "campos": [
+        {"nome": "id", "tipo": "seq", "min": 101, "unico": true},
+        {"nome": "nome", "tipo": "palavra", "unico": true},
+        {"nome": "preco", "tipo": "float", "min": 5, "max": 500, "decimais": 2},
+        {"nome": "estoque", "tipo": "int", "min": 0, "max": 200}
+      ]
+    },
+    {
+      "nome": "pedido",
+      "qtd": 8,
+      "campos": [
+        {"nome": "id", "tipo": "seq", "min": 9001, "unico": true},
+        {"nome": "cliente_id", "tipo": "ref", "ref": "cliente.id"},
+        {"nome": "produto_id", "tipo": "ref", "ref": "produto.id"},
+        {"nome": "quantidade", "tipo": "int", "min": 1, "max": 5},
+        {"nome": "feito_em", "tipo": "data", "min_data": "2026-01-01", "max_data": "2026-12-31"},
+        {"nome": "codigo", "tipo": "uuid", "unico": true}
+      ]
+    }
+  ]
+}
