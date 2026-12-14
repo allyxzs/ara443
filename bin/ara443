@@ -1,0 +1,9 @@
+#!/bin/sh
+# Lançador do ARA 443 Forja: compila e roda a partir do código-fonte local.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+ARA443_ROOT="$ROOT"
+ARA443_CWD="$PWD"
+export ARA443_ROOT ARA443_CWD
+cd "$ROOT"
+exec go run . "$@"
